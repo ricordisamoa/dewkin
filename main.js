@@ -1396,7 +1396,7 @@ Inspector.prototype.registerMapTab = function () {
 					{
 						minZoom: 2,
 						maxZoom: 18,
-						attribution: 'Map data © <a href="//osm.org/copyright">OpenStreetMap</a> contributors'
+						attribution: 'Map data © <a href="//www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 					}
 				)
 				.addTo( map );
