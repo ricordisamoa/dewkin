@@ -1,20 +1,11 @@
 DEWKIN (DEep WiKi INspector)
 ======
 [![Build Status](https://travis-ci.org/ricordisamoa/dewkin.svg?branch=master)](https://travis-ci.org/ricordisamoa/dewkin)
-[![devDependencies Status](https://david-dm.org/ricordisamoa/dewkin/dev-status.svg)](https://david-dm.org/ricordisamoa/dewkin?type=dev)
 
-New features and bugfixes
-------
-* D3.js-based charts
-* Clean internal classes and methods
-* Suggestions while typing user name and project
-* Really submittable form
-* Warning for users with JavaScript disabled
-* Better i18n
-* Up-to-date jQuery and Bootstrap
-* Permalinks!
+Advanced edit counter for Wikimedia projects, featuring visual data representations.
 
-Todo
+Ownership change
 ------
-* Multiple-user inspection
-* Timeline
+DEWKIN was created by [Ricordisamoa](https://meta.wikimedia.org/wiki/User:Ricordisamoa). Its Toolforge ownership has since changed: Huji was added as a co-maintainer of the tool following an adoption request, [T446125](https://phabricator.wikimedia.org/T446125).
+
+The tool is hosted at <https://dewkin.toolforge.org/>.
